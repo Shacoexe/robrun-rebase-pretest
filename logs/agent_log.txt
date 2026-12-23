@@ -1,0 +1,488 @@
+[Wed 12/23/2026  1:58:12.41]  
+PHASE 0: SHA-256 rebase\GameAssembly.dll = ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22 (match OK, installed copy match OK)  
+[2026-12-23] PHASE 2 start: headers read (robrun_offsets.h 57 RR_OFF + 7 RR_SF, robrun_sdk_offsets.h ~180 RR_OFF, rr_native_offsets.h 4 RR_NATIVE). RR_SF/RR_NATIVE semantics: data cells holding Il2CppClass* (validated by name via rr_al_static), MOVE_CLASS_REF is code site 48 8B 0D loading MoveItemAction cell, NULL_COST is method with body 33 C0 C3.
+2026-12-23 02:49:55 | PHASE 2 start: rebase_offsets.py running
+2026-12-23 02:49:55 | GameAssembly SHA-256: ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22 (expect ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22) OK
+2026-12-23 02:49:55 | dump.cs SHA-256: 8d740ac69c09cdbf43b43c72a288f50466bded28c06b7cd281ee2ef75589f0c4
+2026-12-23 02:49:55 | backups ensured in C:\Users\norum\Desktop\Rob run\rebase\backup_headers
+2026-12-23 02:49:55 | headers parsed: main=56 defines, sdk=173 defines, native=4 defines
+2026-12-23 02:49:55 | PE: .text 1000-707f60  il2cpp 708000-5d4985f  .data 7279000-7ba3600
+2026-12-23 02:49:56 | dump.cs parsed: 34186 classes, 124827 fields, 224907 methods
+2026-12-23 02:49:56 | RR_OFF match: 13 changed, 203 unchanged, 6 not found
+2026-12-23 02:49:59 | cell RR_NATIVE_INVENTORY_SLOT_GET (InventorySlotDescription): 3 methods, best 0x744B818 x2 (df=2) (top5: 0x74B7898:3, 0x7431958:3, 0x74A3B08:3, 0x74EEBD0:3, 0x7491C30:3)
+2026-12-23 02:49:59 | cell RR_NATIVE_MOVE_CLASS_REF (MoveItemAction): 4 methods, best 0x74B6A18 x2 (df=2) (top5: 0x74FCB50:4, 0x7427E08:3, 0x7427C90:3, 0x78FD2B8:3, 0x78FD2D8:3)
+2026-12-23 02:49:59 | cell RR_NATIVE_REPLICATION_CLASS (ReplicationUtil): 4 methods, best 0x74A4800 x3 (df=3) (top5: 0x78FD370:4, 0x74A4800:3, 0x74D7808:3, 0x748F808:3, 0x750B008:3)
+2026-12-23 02:49:59 | cell RR_SF_BATTLECAMERAMODEL (BattleCameraModel): 17 methods, best 0x7456620 x12 (df=12) (top5: 0x74C21E8:17, 0x74239E8:17, 0x74FCB50:17, 0x74EEF50:17, 0x74B8118:16)
+2026-12-23 02:49:59 | cell RR_SF_BATTLECHARACTERMODEL (BattleCharacterModel): 107 methods, best 0x74A3838 x53 (df=53) (top5: 0x74FCB50:100, 0x74239E8:87, 0x7519160:84, 0x74EDCD0:84, 0x7518CF8:84)
+2026-12-23 02:49:59 | cell RR_SF_GAMEMODELS (GameModels): 5 methods, best 0x742C000 x5 (df=5) (top5: 0x742C000:5, 0x7454000:5, 0x747A000:5, 0x748E010:5, 0x7514010:5)
+2026-12-23 02:49:59 | cell RR_SF_INVENTORYSLOT (InventorySlot): 17 methods, best 0x7431338 x15 (df=15) (top5: 0x74FCB50:17, 0x74288E0:15, 0x74308F8:15, 0x74B8118:15, 0x746B9D8:15)
+2026-12-23 02:49:59 | cell RR_SF_USEENTITYCOMMANDDESCRIPTION (UseEntityCommandDescription): 74 methods, best 0x743E400 x73 (df=73) (top5: 0x74FCB50:74, 0x78FD370:74, 0x74FFFD0:74, 0x743E400:73, 0x7469800:73)
+2026-12-23 02:49:59 | cell RR_SF_WORLDENTITIESMODEL (WorldEntitiesModel): 348 methods, best 0x74C9668 x261 (df=261) (top5: 0x74FCB50:348, 0x74FFFD0:276, 0x74B8118:269, 0x74C9668:261, 0x74E86C8:261)
+2026-12-23 02:49:59 | cell RR_SF_WORLDMODEL (WorldModel): 20 methods, best 0x7451200 x1 (df=1) (top5: 0x78FD370:17, 0x74FCB50:15, 0x75007C8:14, 0x78FD320:14, 0x74DC058:13)
+2026-12-23 02:49:59 | cell delta median -14151768; per-define: RR_NATIVE_INVENTORY_SLOT_GET:+50732664, RR_NATIVE_MOVE_CLASS_REF:+111698122, RR_NATIVE_REPLICATION_CLASS:-13908784, RR_SF_BATTLECAMERAMODEL:-14572528, RR_SF_BATTLECHARACTERMODEL:-14036976, RR_SF_GAMEMODELS:-14207088, RR_SF_INVENTORYSLOT:-14967352, RR_SF_USEENTITYCOMMANDDESCRIPTION:-14324456, RR_SF_WORLDENTITIESMODEL:-14151768, RR_SF_WORLDMODEL:-14374440
+2026-12-23 02:49:59 | MOVE_CLASS_REF: cell 0x74B6A18, 0 code sites, picked -
+2026-12-23 02:49:59 | NULL_COST: 1059 candidates, picked 0x741930 (TattooUnlockViewClip::get_clipCaps, score 0)
+2026-12-23 02:49:59 | headers rewritten: main=56, sdk=173, native=4 defines
+2026-12-23 02:49:59 | report written: C:\Users\norum\Desktop\Rob run\rebase\rebase_report.md
+2026-12-23 02:49:59 | PHASE 2 done in 0:00:04.901805
+[round4-explore] PE section map + cell->Il2CppClass name resolver (validated 7/12 known cells); full .data scan: inrange=224907 named=0; MoveItemAction cells=[]; RU cells=[]; sdk class blocks dumped -> _explore_out.txt
+[round5-explore] token-resolver discovery: .data class cells hold encoded metadata-usage values (kind=v>>28, idx=v&0xFFFFFFF -> global-metadata.dat string); 224907 code-VA cells = method pointers; 0x78FDxxx cells = (code,meta) pair tables. MoveItemAction cells=[] RU cells=[] -> _explore_out.txt
+[round7-explore] B=0x16F293 verified 1/13 pairs; token kinds={0: 139512, 1: 2, 2: 36257, 4: 3389, 5: 1, 6: 20731, 7: 1, 8: 18285, 10: 29382, 12: 44076, 14: 38, 15: 8}; MoveItemAction cells=[]; ReplicationUtil cells=[] -> _explore_out.txt
+[round8-explore] meta header io=0x27 cnt=117568 do=0x1CB40 var=0 score=0/13; kinds decoded={0: 2495, 6: 33, 8: 388, 10: 453, 14: 33}; MIA cells=[]; RU cells=[] -> _explore_out.txt
+[round10-explore] ScriptMetadata stream-parse: 35,179 entries; anchor 0x7456698='Models.References.Inventory.InventorySlotDescription_TypeInfo'; target cells + site scans + window scan -> _round10_out.txt
+
+=== ROUND 12b probe - 2026-12-23 08:08:49 ===
+Registration-scan debug: ImageBase/MapVATR semantics, count-qword
+occurrences (34724 vs 37465), TeleportWorldModel datapoint encoding.
+== PE ==
+  magic=020b ImageBase=0000020000001000 nsec=8
+
+== qword == 34724 (87a4) occurrences in Data sections ==
+  .rdata   va=020000e83860  +16=34724  ptr=000187381de0 -> foff=00000000 datRa=False
+  .rdata   va=020000e83870  +16=0
+  total occurrences: 2
+
+== qword == 37465 (9259) occurrences in Data sections ==
+  total occurrences: 0
+
+== Il2CppType datapoint candidates for TeleportWorldModel (td 3351) ==
+  h82 = IB+tdOff+3351*82 = 0200016abae6
+    (no hits)
+  h76 = IB+tdOff+3351*76 = 0200016a6c5c
+    (no hits)
+  r82 = tdOff+3351*82 = 0000016aaae6
+    (no hits)
+  r76 = tdOff+3351*76 = 0000016a5c5c
+    (no hits)
+
+
+=== ROUND 12 - 2026-12-23 08:21:52 ===
+Goal: locate WorldModel_TypeInfo data cell (RR_SF_WORLDMODEL) via full
+replica of dumper registration discovery + data-section token scan.
+== PE sections ==
+  magic=020b ImageBase=000180000000
+  .text    va=00001000 vsz=00706f60 praw=00000400 rsz=00707000 chars=60000020  [EXEC]
+  il2cpp   va=00708000 vsz=0564185f praw=00707400 rsz=05641a00 chars=60000020  [EXEC]
+  .rdata   va=05d4a000 vsz=0152e19c praw=05d48e00 rsz=0152e200 chars=40000040  [DATA]
+  .data    va=07279000 vsz=0092a600 praw=07277000 rsz=00658000 chars=c0000040  [DATA]
+  .pdata   va=07ba4000 vsz=0041af0c praw=078cf000 rsz=0041b000 chars=40000040  [DATA]
+  .tls     va=07fbf000 vsz=00000009 praw=07cea000 rsz=00000200 chars=c0000040  [DATA]
+  .fptable va=07fc0000 vsz=00000100 praw=07cea200 rsz=00000200 chars=c0000040  [DATA]
+  .reloc   va=07fc1000 vsz=00235678 praw=07cea400 rsz=00235800 chars=42000040  [?]
+
+== metadata header ==
+  sanity=fab11baf version=39  fields_parsed=95
+  stringOffset=001149b4 stringSize=0051fd84
+  typeDefinitions off=01667988 size=002b7288 count=34724 (stride check: 82.000000)
+  fidx: stringOffset=8 tdOff=59 tdSize=60 tdCnt39=61
+
+== target typedefs (scanning 34724 entries) ==
+
+== target typedefs found ==
+  typedef[3349] name=WorldModel ns=Models.Models.WorldModel decl=1
+  typedef[3350] name=VehiclesWorldModel ns=Models.Models.WorldModel.VehiclesWorld decl=1
+  typedef[3351] name=TeleportWorldModel ns=Models.Models.WorldModel.TeleportWorld decl=1
+  typedef[3353] name=SafeZoneWorldModel ns=Models.Models.WorldModel.SafeZoneWorld decl=1
+  typedef[3357] name=EventWorldModel ns=Models.Models.WorldModel.EventWorld decl=0
+  (registration scan 0.0s)
+
+== metadata registration ==
+  candidates: ['186bcb610']
+  registration va=000186bcb610 rva=06bcb610
+  genericClasses=44174/000186094bd0 genericInsts=29428/0001860f7fc0 genericMethodTable=276895/000186791c20
+  typesCount=118104 types=000186c91f60
+
+== token scan (Data sections, 0.8s) ==
+  valid tokens by usage: [31077, 3502, 21026, 5476, 29403, 44086, 0] (total=134570)
+  usage=1 resolved to target names: 0
+  WorldModel hits: 0
+
+== self-test: TeleportWorldModel_TypeInfo @ 0x7457BE0 ==
+  token=000000002001cf8d usage=1 idx=59334 valid=True
+  resolve -> tenum=0x12 datapoint=000000005924 name=None ns=None decl=None stride=None
+
+== EXTENDED SCAN: all sections (dumper-classified Data may have missed it) ==
+  section .text    usage1 tokens=286
+  section il2cpp   usage1 tokens=7670
+  section .rdata   usage1 tokens=504
+  section .data    usage1 tokens=30573
+  section .pdata   usage1 tokens=0
+  section .tls     usage1 tokens=0
+  section .fptable usage1 tokens=0
+  section .reloc   usage1 tokens=0
+  ext hits: 0
+
+elapsed 3.7s
+
+=== ROUND 12d probe3 - 2026-12-23 08:35:49 ===
+Resolver debug: types[] head/entry hexdump, md name scan (DebugRenderSetup,
+WorldModels, td[0x5924]), Data-section scan for expected typeHandles,
+handle-hit VA -> types[] index lookup.
+== PE ==
+  magic=020b ImageBase=000180000000
+
+== md typedef name scan (34724 entries, stride 82) ==
+  td[3349] name=WorldModel ns=Models.Models.WorldModel
+  td[3350] name=VehiclesWorldModel ns=Models.Models.WorldModel.VehiclesWorld
+  td[3351] name=TeleportWorldModel ns=Models.Models.WorldModel.TeleportWorld
+  td[3353] name=SafeZoneWorldModel ns=Models.Models.WorldModel.SafeZoneWorld
+  td[3357] name=EventWorldModel ns=Models.Models.WorldModel.EventWorld
+  td[22820] name=DebugRenderSetup ns=UnityEngine.Rendering.Universal
+  td[22820] (0x5924) name=DebugRenderSetup ns=UnityEngine.Rendering.Universal
+  td76[22820] name=None ns=None
+
+== types[] @ va=000186c91f60 foff=06c90d60 ==
+  first 16 ptrs: 00187668728 001876689c8 00187668b88 00187668e38 00187668f78 00187669238 00187669698 00187669838 00187669a98 00187669c58 00187669ee8 0018766a0c8 0018766a328 0018766a4a8 0018766a788 0018766a908
+  typePtrs[59334] = 00018769bb88 -> foff 07699b88
+  32 bytes @entry: 24 59 00 00 00 00 00 00 00 00 12 00 00 00 00 00 5b 35 00 00 00 00 00 00 00 00 12 00 00 00 00 00
+  as <QI: datapoint=000000005924 bits=00120000 tenum=12
+
+== scan Data sections for expected Il2CppType handles ==
+
+  DebugRenderSetup td=22820 stride=76 handle=00018180f038
+    (no hits in Data sections)
+
+  DebugRenderSetup td=22820 stride=82 handle=000181830710
+    (no hits in Data sections)
+
+  EventWorldModel td=3357 stride=76 handle=0001816a5e24
+    (no hits in Data sections)
+
+  EventWorldModel td=3357 stride=82 handle=0001816aacd2
+    (no hits in Data sections)
+
+  SafeZoneWorldModel td=3353 stride=76 handle=0001816a5cf4
+    (no hits in Data sections)
+
+  SafeZoneWorldModel td=3353 stride=82 handle=0001816aab8a
+    (no hits in Data sections)
+
+  TeleportWorldModel td=3351 stride=76 handle=0001816a5c5c
+    (no hits in Data sections)
+
+  TeleportWorldModel td=3351 stride=82 handle=0001816aaae6
+    (no hits in Data sections)
+
+  VehiclesWorldModel td=3350 stride=76 handle=0001816a5c10
+    (no hits in Data sections)
+
+  VehiclesWorldModel td=3350 stride=82 handle=0001816aaa94
+    (no hits in Data sections)
+
+  WorldModel td=3349 stride=76 handle=0001816a5bc4
+    (no hits in Data sections)
+
+  WorldModel td=3349 stride=82 handle=0001816aaa42
+    (no hits in Data sections)
+
+== token at cell rva 07457be0 ==
+  token=000000004002ac43 usage=2 idx=87585
+  +8: token=00000000200363f9 usage=1 idx=111100
+
+
+=== ROUND 12 - 2026-12-23 08:43:51 ===
+Goal: locate WorldModel_TypeInfo data cell (RR_SF_WORLDMODEL) via full
+replica of dumper registration discovery + data-section token scan.
+== PE sections ==
+  magic=020b ImageBase=000180000000
+  .text    va=00001000 vsz=00706f60 praw=00000400 rsz=00707000 chars=60000020  [EXEC]
+  il2cpp   va=00708000 vsz=0564185f praw=00707400 rsz=05641a00 chars=60000020  [EXEC]
+  .rdata   va=05d4a000 vsz=0152e19c praw=05d48e00 rsz=0152e200 chars=40000040  [DATA]
+  .data    va=07279000 vsz=0092a600 praw=07277000 rsz=00658000 chars=c0000040  [DATA]
+  .pdata   va=07ba4000 vsz=0041af0c praw=078cf000 rsz=0041b000 chars=40000040  [DATA]
+  .tls     va=07fbf000 vsz=00000009 praw=07cea000 rsz=00000200 chars=c0000040  [DATA]
+  .fptable va=07fc0000 vsz=00000100 praw=07cea200 rsz=00000200 chars=c0000040  [DATA]
+  .reloc   va=07fc1000 vsz=00235678 praw=07cea400 rsz=00235800 chars=42000040  [?]
+
+== metadata header ==
+  sanity=fab11baf version=39  fields_parsed=95
+  stringOffset=001149b4 stringSize=0051fd84
+  typeDefinitions off=01667988 size=002b7288 count=34724 (stride check: 82.000000)
+  fidx: stringOffset=8 tdOff=59 tdSize=60 tdCnt39=61
+
+== target typedefs (scanning 34724 entries) ==
+
+== target typedefs found ==
+  typedef[3349] name=WorldModel ns=Models.Models.WorldModel decl=1
+  typedef[3350] name=VehiclesWorldModel ns=Models.Models.WorldModel.VehiclesWorld decl=1
+  typedef[3351] name=TeleportWorldModel ns=Models.Models.WorldModel.TeleportWorld decl=1
+  typedef[3353] name=SafeZoneWorldModel ns=Models.Models.WorldModel.SafeZoneWorld decl=1
+  typedef[3357] name=EventWorldModel ns=Models.Models.WorldModel.EventWorld decl=0
+  (registration scan 0.0s)
+
+== metadata registration ==
+  candidates: ['186bcb610']
+  registration va=000186bcb610 rva=06bcb610
+  genericClasses=44174/000186094bd0 genericInsts=29428/0001860f7fc0 genericMethodTable=276895/000186791c20
+  typesCount=118104 types=000186c91f60
+
+== token scan (Data sections, 0.8s) ==
+  valid tokens by usage: [31077, 3502, 21026, 5476, 29403, 44086, 0] (total=134570)
+  usage=1 tokens: 31077, named: 17833
+  first named samples:
+    va=070bb1e0 idx=66524 name=ITypeDescriptorFilterService ns=System.ComponentModel.Design
+    va=0741ea20 idx=66039 name=IReflectableType ns=System.Reflection
+    va=0741ea28 idx=91218 name=<>c__DisplayClass1_1 ns=
+    va=0741ea98 idx=49187 name=ATGTextJobSystem ns=UnityEngine.UIElements
+    va=0741eaa0 idx=74385 name=OnUnregisterPlayersCallbackInternal ns=Epic.OnlineServices.Sessions
+    va=0741eaa8 idx=98804 name=ResourceCallback ns=
+    va=0741eb18 idx=57061 name=CollidersIdData ns=Models.Utils.Data.Colliders
+    va=0741eb20 idx=82429 name=SmartFormatter ns=UnityEngine.Localization.SmartFormat
+    va=0741eb98 idx=66040 name=IRegisterDisposable ns=Core
+    va=0741eba0 idx=91219 name=<>c ns=
+  WorldModel hits: 0
+
+== self-test: script.json anchors 122023520/122023528 ==
+  +0 rva=0745ee60 token=000000002001cf8d usage=1 idx=59334 valid=True
+       resolve -> tenum=0x12 datapoint=000000005924 name=DebugRenderSetup ns=UnityEngine.Rendering.Universal  [OK]
+  +8 rva=0745ee68 token=00000000200295c1 usage=1 idx=84704 valid=True
+       resolve -> tenum=0x12 datapoint=000000000d17 name=TeleportWorldModel ns=Models.Models.WorldModel.TeleportWorld  [OK]
+
+== EXTENDED SCAN: all sections (dumper-classified Data may have missed it) ==
+  section .text    usage1 tokens=286
+  section il2cpp   usage1 tokens=7670
+  section .rdata   usage1 tokens=504
+  section .data    usage1 tokens=30573
+  section .pdata   usage1 tokens=0
+  section .tls     usage1 tokens=0
+  section .fptable usage1 tokens=0
+  section .reloc   usage1 tokens=0
+  ext hits: 4
+    EXT .data    va=0745ee68 idx=84704 tok=00000000200295c1 name=TeleportWorldModel ns=Models.Models.WorldModel.TeleportWorld decl=1
+    EXT .data    va=07495a88 idx=61604 tok=000000002001e149 name=EventWorldModel ns=Models.Models.WorldModel.EventWorld decl=0
+    EXT .data    va=074bc568 idx=88003 tok=000000002002af87 name=VehiclesWorldModel ns=Models.Models.WorldModel.VehiclesWorld decl=1
+    EXT .data    va=074dcfe0 idx=80336 tok=00000000200273a1 name=SafeZoneWorldModel ns=Models.Models.WorldModel.SafeZoneWorld decl=1
+
+elapsed 3.4s
+
+=== ROUND 12e probe4 - 2026-12-23 08:46:07 ===
+Airtight WorldModel cell proof: reverse types[] scan for datapoint==td
+(3349 + 4 nested controls), then whole-binary token search per slot.
+== types[] reverse scan (118104 entries) ==
+  td 3349 (WorldModel): 2 slot(s) ['5323', '89028']
+  td 3350 (VehiclesWorldModel): 4 slot(s) ['7056', '88003', '88004', '88005']
+  td 3351 (TeleportWorldModel): 3 slot(s) ['4330', '84704', '84705']
+  td 3353 (SafeZoneWorldModel): 3 slot(s) ['4494', '80336', '80337']
+  td 3357 (EventWorldModel): 3 slot(s) ['4849', '61604', '61605']
+
+== token search (all sections) for usage=1 cells per slot ==
+
+-- td 3349 (WorldModel)
+   slots with cells: 0/2
+
+-- td 3350 (VehiclesWorldModel)
+   idx=88003 tok=000000002002af87 -> .data@00245568
+   slots with cells: 1/4
+
+-- td 3351 (TeleportWorldModel)
+   idx=84704 tok=00000000200295c1 -> .data@001e7e68
+   slots with cells: 1/3
+
+-- td 3353 (SafeZoneWorldModel)
+   idx=80336 tok=00000000200273a1 -> .data@00265fe0
+   slots with cells: 1/3
+
+-- td 3357 (EventWorldModel)
+   idx=61604 tok=000000002001e149 -> .data@0021ea88
+   slots with cells: 1/3
+
+
+=== ROUND 13 verify - 2026-12-23 09:01:53 ===
+In-file verification of FINAL header patch values (SF cells, native
+code sites/cells, armor_static windows, NULL_COST body, SHA-256).
+== round 13: header patch verification ==
+ScriptMetadata entries=35,179
+
+== 1) GameAssembly SHA-256 ==
+  ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22  OK
+
+== 2) RR_SF cells (ScriptMetadata name + token sanity) ==
+  0x7456240   Models.Models.InventorySlot.InventorySlot_TypeInfo                       tok=000000002002128B usage=1 OK
+  0x7458440   Game.Battle.Entities.Player.Camera.BattleCameraModel_TypeInfo            tok=000000002001925B usage=1 OK
+  0x745BBF0   Models.Models.BattleCharacter.BattleCharacterModel_TypeInfo              tok=0000000020019309 usage=1 OK
+  0x74A22E8   Models.References.Input.UseEntityCommandDescription_TypeInfo             tok=000000002002A929 usage=1 OK
+  0x74B8118   Models.Models.GameModels_TypeInfo                                        tok=000000002001EB7D usage=1 OK
+  0x74DAAE8   Models.Models.WorldEntities.WorldEntitiesModel_TypeInfo                  tok=000000002002B779 usage=1 OK
+  cells OK: 6/6
+
+== 3) RR_NATIVE_MOVE_CLASS_REF = 0x937450 (code site) ==
+  bytes: 48 8b 0d 81 62 ba 06
+  48 8B 0D disp=+112878209 (0x6BA6281) -> target 0x74DD6D8  name=Game.Battle.Inventory.MoveItemAction_TypeInfo  OK
+
+== 4) RR_NATIVE_REPLICATION_CLASS = 0x74BD9B8 (data cell) ==
+  tok=0000000020026D0F name=Models.Replication.ReplicationUtil_TypeInfo  OK
+
+== 5) RR_NATIVE_INVENTORY_SLOT_GET window ==
+  -- NEW 0x3C7B930 (0x3C7B930, 160B): 6 RIP-relative site(s)
+     site 0x3C7B942   -> 0x7456698   Models.References.Inventory.InventorySlotDescription_TypeInfo   <== ISD
+     site 0x3C7B94E   -> 0x7432168   -
+     site 0x3C7B95A   -> 0x7432458   -
+     site 0x3C7B966   -> 0x74325D0   -
+     site 0x3C7B9A0   -> 0x7456698   Models.References.Inventory.InventorySlotDescription_TypeInfo   <== ISD
+     site 0x3C7B9B8   -> 0x7456698   Models.References.Inventory.InventorySlotDescription_TypeInfo   <== ISD
+  verdict NEW:  OK
+  -- OLD 0x74B7898 (negative control) (0x74B7898, 160B): 0 RIP-relative site(s)
+  verdict OLD:  OK (no ISD, as expected)
+
+== 6) RR_NATIVE_NULL_COST = 0x741930 (33 C0 C3) ==
+  bytes: 33 c0 c3  name=-  OK
+
+elapsed 0.8s
+
+=== ROUND 11 (restated) ===
+_round11.py executed earlier in the session but its output file (_round11_out.txt)
+was never persisted and the run was not logged at the time. Facts recovered from it
+(armor_static window sim at 0x3C7B930, ISD site census with .pdata boundaries,
+MIA 27-site contexts, armor body verify rr_armor_check_body@0xA31B70 /
+rr_armor_box_body@0x6DD3C0 / rr_armor_set_body@0x7EC730, metadata typeDefinitions
+WorldModel hunt) were all re-derived and re-verified in rounds 12-13. Restated
+here for log completeness.
+
+=== ROUND 13 header patches ===
+All three headers patched with the verified final values (rounds 10-13 ground
+truth, superseding the df-heuristic picks in the round-2/4 report):
+- robrun_offsets.h RR_SF block: USEENT 0x74A22E8, INVENT 0x7456240, GAMEMO
+  0x74B8118, WORLDMODEL 0x8206828 kept (probe 4: 0/2 cells, zero consumers),
+  BATTLECAM 0x7458440, WEM 0x74DAAE8, BATTLECHAR 0x745BBF0.
+- rr_native_offsets.h: MOVE 0x937450 (code 48 8B 0D -> MIA 0x74DD6D8), RU
+  0x74BD9B8 (cell), INVENTORY_SLOT_GET 0x3C7B930 (armor_static window),
+  NULL_COST 0x741930 (33 C0 C3).
+- robrun_sdk_offsets.h NOT-FOUND verdicts: CAMERA_BRAIN_STATE 0xB0->0x90
+  (CinemachineBrain.m_CameraState); FC_MIX_STATE 0xC8->0x228
+  (CinemachineMixingCamera.m_CameraState); FC_BRAIN_ACTIVE 0xA0 kept (field
+  removed upstream, freecam degrades via u_is checks); FC_BLEND_STATE 0xE0
+  kept (class absent from dump, no consumers); VOICE_HIDE_ID 0x64 kept (field
+  removed, reads adjacent padding, rr_hiding.h degrades); SLOT_NICKNAME 0x30
+  kept (Nickname renamed ClanTag, same offset/contract).
+grep: no NOT-FOUND/verify-manually markers remain in src/client/*.h.
+
+=== TOOLS UPDATE + PHASE 2 RERUN ===
+tools/rebase_offsets.py updated with VERIFIED_SF / VERIFIED_KEEP_OLD /
+VERIFIED_NATIVE override tables and KEEP_OLD_SDK (removed/renamed upstream) so
+re-runs reproduce the final headers instead of the df-heuristic picks; report
+gains a verified-values section and a kept-old section. Snapshot of the
+patched headers kept in rebase/backup_headers_prerun for diff; tool rerun
+below must be idempotent.
+
+=== PHASE 2 RERUN RESULTS ===
+Rerun: RR_OFF 0 changed / 218 unchanged / 0 not found (222 defines = 49 main
++ 173 sdk; 4 kept-old counted separately); verified merge 7 RR_SF + 4
+RR_NATIVE; NULL_COST heuristic independently picked the same 0x741930.
+fc /N vs backup_headers_prerun: ALL THREE HEADERS BYTE-IDENTICAL (idempotent
+rerun confirmed, twice - also after NULL_COST report dedup fix).
+rebase_report.md regenerated: final verified-values section, kept-old
+section, heuristic candidates demoted to history.
+Evidence artifacts recorded: _probe_reg_out.txt, _probe_reg3_out.txt,
+_probe_reg4_out.txt, _round12_out.txt, _verify_out.txt, rebase_report.md.
+
+=== PHASE 4 BUILD ===
+MSBuild: C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\MSBuild\
+Current\Bin\MSBuild.exe - RobRun.sln Release x64, log -> rebase\build_log.txt.
+Windows Kits 10 Include present (WDK_YES); full solution first, client-only
+fallback if driver projects lack WDK targets.
+2026-12-23 09:18:07 | PHASE 2 start: rebase_offsets.py running
+2026-12-23 09:18:07 | GameAssembly SHA-256: ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22 (expect ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22) OK
+2026-12-23 09:18:07 | dump.cs SHA-256: 8d740ac69c09cdbf43b43c72a288f50466bded28c06b7cd281ee2ef75589f0c4
+2026-12-23 09:18:07 | backups ensured in C:\Users\norum\Desktop\Rob run\rebase\backup_headers
+2026-12-23 09:18:07 | headers parsed: main=56 defines, sdk=173 defines, native=4 defines
+2026-12-23 09:18:07 | PE: .text 1000-707f60  il2cpp 708000-5d4985f  .data 7279000-7ba3600
+2026-12-23 09:18:08 | dump.cs parsed: 34186 classes, 124827 fields, 224907 methods
+2026-12-23 09:18:08 | RR_OFF match: 0 changed, 218 unchanged, 0 not found
+2026-12-23 09:18:11 | cell RR_NATIVE_INVENTORY_SLOT_GET (InventorySlotDescription): 3 methods, best 0x744B818 x2 (df=2) (top5: 0x74B7898:3, 0x7431958:3, 0x74A3B08:3, 0x74EEBD0:3, 0x7491C30:3)
+2026-12-23 09:18:11 | cell RR_NATIVE_MOVE_CLASS_REF (MoveItemAction): 4 methods, best 0x74B6A18 x2 (df=2) (top5: 0x74FCB50:4, 0x7427E08:3, 0x7427C90:3, 0x78FD2B8:3, 0x78FD2D8:3)
+2026-12-23 09:18:11 | cell RR_NATIVE_REPLICATION_CLASS (ReplicationUtil): 4 methods, best 0x74A4800 x3 (df=3) (top5: 0x78FD370:4, 0x74A4800:3, 0x74D7808:3, 0x748F808:3, 0x750B008:3)
+2026-12-23 09:18:11 | cell RR_SF_BATTLECAMERAMODEL (BattleCameraModel): 17 methods, best 0x7456620 x12 (df=12) (top5: 0x74C21E8:17, 0x74239E8:17, 0x74FCB50:17, 0x74EEF50:17, 0x74B8118:16)
+2026-12-23 09:18:11 | cell RR_SF_BATTLECHARACTERMODEL (BattleCharacterModel): 107 methods, best 0x74A3838 x53 (df=53) (top5: 0x74FCB50:100, 0x74239E8:87, 0x7519160:84, 0x74EDCD0:84, 0x7518CF8:84)
+2026-12-23 09:18:11 | cell RR_SF_GAMEMODELS (GameModels): 5 methods, best 0x742C000 x5 (df=5) (top5: 0x742C000:5, 0x7454000:5, 0x747A000:5, 0x748E010:5, 0x7514010:5)
+2026-12-23 09:18:11 | cell RR_SF_INVENTORYSLOT (InventorySlot): 17 methods, best 0x7431338 x15 (df=15) (top5: 0x74FCB50:17, 0x74288E0:15, 0x74308F8:15, 0x74B8118:15, 0x746B9D8:15)
+2026-12-23 09:18:11 | cell RR_SF_USEENTITYCOMMANDDESCRIPTION (UseEntityCommandDescription): 74 methods, best 0x743E400 x73 (df=73) (top5: 0x74FCB50:74, 0x78FD370:74, 0x74FFFD0:74, 0x743E400:73, 0x7469800:73)
+2026-12-23 09:18:11 | cell RR_SF_WORLDENTITIESMODEL (WorldEntitiesModel): 348 methods, best 0x74C9668 x261 (df=261) (top5: 0x74FCB50:348, 0x74FFFD0:276, 0x74B8118:269, 0x74C9668:261, 0x74E86C8:261)
+2026-12-23 09:18:11 | cell RR_SF_WORLDMODEL (WorldModel): 20 methods, best 0x7451200 x1 (df=1) (top5: 0x78FD370:17, 0x74FCB50:15, 0x75007C8:14, 0x78FD320:14, 0x74DC058:13)
+2026-12-23 09:18:11 | cell delta median -70784; per-define: RR_NATIVE_INVENTORY_SLOT_GET:+58523368, RR_NATIVE_MOVE_CLASS_REF:+112719304, RR_NATIVE_REPLICATION_CLASS:-102840, RR_SF_BATTLECAMERAMODEL:-7712, RR_SF_BATTLECHARACTERMODEL:+293960, RR_SF_GAMEMODELS:-573720, RR_SF_INVENTORYSLOT:-151304, RR_SF_USEENTITYCOMMANDDESCRIPTION:-409320, RR_SF_WORLDENTITIESMODEL:-70784, RR_SF_WORLDMODEL:-14374440
+2026-12-23 09:18:11 | MOVE_CLASS_REF: cell 0x74B6A18, 0 code sites, picked -
+2026-12-23 09:18:12 | NULL_COST: 1059 candidates, picked 0x741930 (TattooUnlockViewClip::get_clipCaps, score 0)
+2026-12-23 09:18:12 | override RR_NATIVE_MOVE_CLASS_REF: 0x0 -> 0x937450 (verified)
+2026-12-23 09:18:12 | override RR_NATIVE_REPLICATION_CLASS: 0x78FD370 -> 0x74BD9B8 (verified)
+2026-12-23 09:18:12 | override RR_NATIVE_INVENTORY_SLOT_GET: 0x74B7898 -> 0x3C7B930 (verified)
+2026-12-23 09:18:12 | verified values merged: 7 RR_SF, 4 RR_NATIVE
+2026-12-23 09:18:12 | headers rewritten: main=56, sdk=173, native=4 defines
+2026-12-23 09:18:12 | report written: C:\Users\norum\Desktop\Rob run\rebase\rebase_report.md
+2026-12-23 09:18:12 | PHASE 2 done in 0:00:04.894429
+2026-12-23 09:19:31 | PHASE 2 start: rebase_offsets.py running
+2026-12-23 09:19:31 | GameAssembly SHA-256: ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22 (expect ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22) OK
+2026-12-23 09:19:31 | dump.cs SHA-256: 8d740ac69c09cdbf43b43c72a288f50466bded28c06b7cd281ee2ef75589f0c4
+2026-12-23 09:19:31 | backups ensured in C:\Users\norum\Desktop\Rob run\rebase\backup_headers
+2026-12-23 09:19:31 | headers parsed: main=56 defines, sdk=173 defines, native=4 defines
+2026-12-23 09:19:31 | PE: .text 1000-707f60  il2cpp 708000-5d4985f  .data 7279000-7ba3600
+2026-12-23 09:19:32 | dump.cs parsed: 34186 classes, 124827 fields, 224907 methods
+2026-12-23 09:19:32 | RR_OFF match: 0 changed, 218 unchanged, 0 not found
+2026-12-23 09:19:35 | cell RR_NATIVE_INVENTORY_SLOT_GET (InventorySlotDescription): 3 methods, best 0x744B818 x2 (df=2) (top5: 0x74B7898:3, 0x7431958:3, 0x74A3B08:3, 0x74EEBD0:3, 0x7491C30:3)
+2026-12-23 09:19:35 | cell RR_NATIVE_MOVE_CLASS_REF (MoveItemAction): 4 methods, best 0x74B6A18 x2 (df=2) (top5: 0x74FCB50:4, 0x7427E08:3, 0x7427C90:3, 0x78FD2B8:3, 0x78FD2D8:3)
+2026-12-23 09:19:35 | cell RR_NATIVE_REPLICATION_CLASS (ReplicationUtil): 4 methods, best 0x74A4800 x3 (df=3) (top5: 0x78FD370:4, 0x74A4800:3, 0x74D7808:3, 0x748F808:3, 0x750B008:3)
+2026-12-23 09:19:35 | cell RR_SF_BATTLECAMERAMODEL (BattleCameraModel): 17 methods, best 0x7456620 x12 (df=12) (top5: 0x74C21E8:17, 0x74239E8:17, 0x74FCB50:17, 0x74EEF50:17, 0x74B8118:16)
+2026-12-23 09:19:35 | cell RR_SF_BATTLECHARACTERMODEL (BattleCharacterModel): 107 methods, best 0x74A3838 x53 (df=53) (top5: 0x74FCB50:100, 0x74239E8:87, 0x7519160:84, 0x74EDCD0:84, 0x7518CF8:84)
+2026-12-23 09:19:35 | cell RR_SF_GAMEMODELS (GameModels): 5 methods, best 0x742C000 x5 (df=5) (top5: 0x742C000:5, 0x7454000:5, 0x747A000:5, 0x748E010:5, 0x7514010:5)
+2026-12-23 09:19:35 | cell RR_SF_INVENTORYSLOT (InventorySlot): 17 methods, best 0x7431338 x15 (df=15) (top5: 0x74FCB50:17, 0x74288E0:15, 0x74308F8:15, 0x74B8118:15, 0x746B9D8:15)
+2026-12-23 09:19:35 | cell RR_SF_USEENTITYCOMMANDDESCRIPTION (UseEntityCommandDescription): 74 methods, best 0x743E400 x73 (df=73) (top5: 0x74FCB50:74, 0x78FD370:74, 0x74FFFD0:74, 0x743E400:73, 0x7469800:73)
+2026-12-23 09:19:35 | cell RR_SF_WORLDENTITIESMODEL (WorldEntitiesModel): 348 methods, best 0x74C9668 x261 (df=261) (top5: 0x74FCB50:348, 0x74FFFD0:276, 0x74B8118:269, 0x74C9668:261, 0x74E86C8:261)
+2026-12-23 09:19:35 | cell RR_SF_WORLDMODEL (WorldModel): 20 methods, best 0x7451200 x1 (df=1) (top5: 0x78FD370:17, 0x74FCB50:15, 0x75007C8:14, 0x78FD320:14, 0x74DC058:13)
+2026-12-23 09:19:35 | cell delta median -70784; per-define: RR_NATIVE_INVENTORY_SLOT_GET:+58523368, RR_NATIVE_MOVE_CLASS_REF:+112719304, RR_NATIVE_REPLICATION_CLASS:-102840, RR_SF_BATTLECAMERAMODEL:-7712, RR_SF_BATTLECHARACTERMODEL:+293960, RR_SF_GAMEMODELS:-573720, RR_SF_INVENTORYSLOT:-151304, RR_SF_USEENTITYCOMMANDDESCRIPTION:-409320, RR_SF_WORLDENTITIESMODEL:-70784, RR_SF_WORLDMODEL:-14374440
+2026-12-23 09:19:35 | MOVE_CLASS_REF: cell 0x74B6A18, 0 code sites, picked -
+2026-12-23 09:19:36 | NULL_COST: 1059 candidates, picked 0x741930 (TattooUnlockViewClip::get_clipCaps, score 0)
+2026-12-23 09:19:36 | override RR_NATIVE_MOVE_CLASS_REF: 0x0 -> 0x937450 (verified)
+2026-12-23 09:19:36 | override RR_NATIVE_REPLICATION_CLASS: 0x78FD370 -> 0x74BD9B8 (verified)
+2026-12-23 09:19:36 | override RR_NATIVE_INVENTORY_SLOT_GET: 0x74B7898 -> 0x3C7B930 (verified)
+2026-12-23 09:19:36 | verified values merged: 7 RR_SF, 4 RR_NATIVE
+2026-12-23 09:19:36 | headers rewritten: main=56, sdk=173, native=4 defines
+2026-12-23 09:19:36 | report written: C:\Users\norum\Desktop\Rob run\rebase\rebase_report.md
+2026-12-23 09:19:36 | PHASE 2 done in 0:00:05.020990
+
+=== PHASE 4 RESULTS + MISSION CLOSE ===
+Toolset resolution: project pins v143, VS18 BuildTools has only MSVC
+14.51.36231; the registered platform toolset is v145 (per
+VC\Auxiliary\Build\Microsoft.VCToolsVersion.v145.default.txt and
+MSBuild\Microsoft\VC\v180\Platforms\x64\PlatformToolsets\v145). Build via
+command-line override /p:PlatformToolset=v145 - no project file edits.
+Build: Release x64 FULL SOLUTION, all three projects green (no rebase-caused
+compile errors, no source fixes needed):
+  - bin\RobRunDriver.sys  17,408 B   (warnings C4028 x2 + C4996 in smx_drv.c,
+    pre-existing, unrelated to rebase)
+  - bin\RobRunMapper.exe  555,520 B
+  - bin\RobRun.exe        21,840,384 B
+Log: rebase\build_log.txt.
+Closing gate - GameAssembly.dll SHA-256 (end):
+  ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22  OK
+  (== start-of-mission expected value; verified start AND end)
+Deliverables: rebase\rebase_report.md, dump.cs + script.json,
+tools\rebase_offsets.py (idempotent, verified-override tables), 3 patched
+headers + rebase\backup_headers (original) + backup_headers_prerun (patched
+snapshot), rebase\build_log.txt + bin binaries.
+MISSION COMPLETE.
+2026-12-23 14:24:45 | PHASE 2 start: rebase_offsets.py running
+2026-12-23 14:24:45 | GameAssembly SHA-256: ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22 (expect ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22) OK
+2026-12-23 14:24:45 | dump.cs SHA-256: 8d740ac69c09cdbf43b43c72a288f50466bded28c06b7cd281ee2ef75589f0c4
+2026-12-23 14:24:45 | backups ensured in C:\Users\norum\Desktop\Rob run\rebase\backup_headers
+2026-12-23 14:24:45 | headers parsed: main=56 defines, sdk=173 defines, native=4 defines
+2026-12-23 14:24:45 | PE: .text 1000-707f60  il2cpp 708000-5d4985f  .data 7279000-7ba3600
+2026-12-23 14:24:47 | dump.cs parsed: 34186 classes, 124827 fields, 224907 methods
+2026-12-23 14:24:47 | RR_OFF match: 0 changed, 218 unchanged, 0 not found
+2026-12-23 14:24:49 | cell RR_NATIVE_INVENTORY_SLOT_GET (InventorySlotDescription): 3 methods, best 0x744B818 x2 (df=2) (top5: 0x74B7898:3, 0x7431958:3, 0x74A3B08:3, 0x74EEBD0:3, 0x7491C30:3)
+2026-12-23 14:24:49 | cell RR_NATIVE_MOVE_CLASS_REF (MoveItemAction): 4 methods, best 0x74B6A18 x2 (df=2) (top5: 0x74FCB50:4, 0x7427E08:3, 0x7427C90:3, 0x78FD2B8:3, 0x78FD2D8:3)
+2026-12-23 14:24:49 | cell RR_NATIVE_REPLICATION_CLASS (ReplicationUtil): 4 methods, best 0x74A4800 x3 (df=3) (top5: 0x78FD370:4, 0x74A4800:3, 0x74D7808:3, 0x748F808:3, 0x750B008:3)
+2026-12-23 14:24:49 | cell RR_SF_BATTLECAMERAMODEL (BattleCameraModel): 17 methods, best 0x7456620 x12 (df=12) (top5: 0x74C21E8:17, 0x74239E8:17, 0x74FCB50:17, 0x74EEF50:17, 0x74B8118:16)
+2026-12-23 14:24:49 | cell RR_SF_BATTLECHARACTERMODEL (BattleCharacterModel): 107 methods, best 0x74A3838 x53 (df=53) (top5: 0x74FCB50:100, 0x74239E8:87, 0x7519160:84, 0x74EDCD0:84, 0x7518CF8:84)
+2026-12-23 14:24:49 | cell RR_SF_GAMEMODELS (GameModels): 5 methods, best 0x742C000 x5 (df=5) (top5: 0x742C000:5, 0x7454000:5, 0x747A000:5, 0x748E010:5, 0x7514010:5)
+2026-12-23 14:24:49 | cell RR_SF_INVENTORYSLOT (InventorySlot): 17 methods, best 0x7431338 x15 (df=15) (top5: 0x74FCB50:17, 0x74288E0:15, 0x74308F8:15, 0x74B8118:15, 0x746B9D8:15)
+2026-12-23 14:24:49 | cell RR_SF_USEENTITYCOMMANDDESCRIPTION (UseEntityCommandDescription): 74 methods, best 0x743E400 x73 (df=73) (top5: 0x74FCB50:74, 0x78FD370:74, 0x74FFFD0:74, 0x743E400:73, 0x7469800:73)
+2026-12-23 14:24:49 | cell RR_SF_WORLDENTITIESMODEL (WorldEntitiesModel): 348 methods, best 0x74C9668 x261 (df=261) (top5: 0x74FCB50:348, 0x74FFFD0:276, 0x74B8118:269, 0x74C9668:261, 0x74E86C8:261)
+2026-12-23 14:24:49 | cell RR_SF_WORLDMODEL (WorldModel): 20 methods, best 0x7451200 x1 (df=1) (top5: 0x78FD370:17, 0x74FCB50:15, 0x75007C8:14, 0x78FD320:14, 0x74DC058:13)
+2026-12-23 14:24:49 | cell delta median -70784; per-define: RR_NATIVE_INVENTORY_SLOT_GET:+58523368, RR_NATIVE_MOVE_CLASS_REF:+112719304, RR_NATIVE_REPLICATION_CLASS:-102840, RR_SF_BATTLECAMERAMODEL:-7712, RR_SF_BATTLECHARACTERMODEL:+293960, RR_SF_GAMEMODELS:-573720, RR_SF_INVENTORYSLOT:-151304, RR_SF_USEENTITYCOMMANDDESCRIPTION:-409320, RR_SF_WORLDENTITIESMODEL:-70784, RR_SF_WORLDMODEL:-14374440
+2026-12-23 14:24:50 | MOVE_CLASS_REF: cell 0x74B6A18, 0 code sites, picked -
+2026-12-23 14:24:50 | NULL_COST: 1059 candidates, picked 0x741930 (TattooUnlockViewClip::get_clipCaps, score 0)
+2026-12-23 14:24:50 | override RR_NATIVE_MOVE_CLASS_REF: 0x0 -> 0x937450 (verified)
+2026-12-23 14:24:50 | override RR_NATIVE_REPLICATION_CLASS: 0x78FD370 -> 0x74BD9B8 (verified)
+2026-12-23 14:24:50 | override RR_NATIVE_INVENTORY_SLOT_GET: 0x74B7898 -> 0x3C7B930 (verified)
+2026-12-23 14:24:50 | verified values merged: 7 RR_SF, 4 RR_NATIVE
+2026-12-23 14:24:50 | headers rewritten: main=56, sdk=173, native=4 defines
+2026-12-23 14:24:50 | report written: C:\Users\norum\Desktop\Rob run\rebase\rebase_report.md
+2026-12-23 14:24:50 | PHASE 2 done in 0:00:05.451068

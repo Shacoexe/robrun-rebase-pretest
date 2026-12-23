@@ -50,9 +50,12 @@ Companion di [`robrun-external-reader`](https://github.com/Shacoexe/robrun-exter
 │   ├── build_log.txt           Build hide-patched 23/12 14:13 (MSBuild v145)
 │   ├── build_log_prehide.txt   Log build precedente (08:22)
 │   └── hide_patch/             README restore + main.c.orig pre-patch
+├── logs/
+│   └── agent_log.txt           Log append-only della sessione (ground-truth: round, override, rerun)
 ├── tools/                      Strumenti
 │   ├── rebase_offsets.py       Rebase offset da dump.cs + GameAssembly.dll (idempotente)
-│   └── smx_probe.py            Probe canale SMX (token Xorshift/BootId, op BASE/PEB/READ)
+│   ├── smx_probe.py            Probe canale SMX (token Xorshift/BootId, op BASE/PEB/READ)
+│   └── gh_publish/             Script usati per pubblicare questa repo (credential fill, create, stage, push)
 └── scratch/                    Ricerca web + probe usa-e-getta (vedi scratch_manifest.md)
 ```
 
