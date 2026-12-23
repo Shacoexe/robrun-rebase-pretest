@@ -1,0 +1,134 @@
+######## 1. metadata header ########
+  magic=0xFAB11BAF version=39  filesize=30177304
+    u32[00] @0x00 = 0xFAB11BAF   4205910959
+    u32[01] @0x04 = 0x27         39
+    u32[02] @0x08 = 0x17C        380
+    u32[03] @0x0C = 0x1CB40      117568
+    u32[04] @0x10 = 0x72D0       29392
+    u32[05] @0x14 = 0x1CCBC      117948
+    u32[06] @0x18 = 0xF7CF5      1015029
+    u32[07] @0x1C = 0x72CF       29391
+    u32[08] @0x20 = 0x1149B4     1132980
+    u32[09] @0x24 = 0x51FD84     5373316
+    u32[10] @0x28 = 0x3DDA6      253350
+    u32[11] @0x2C = 0x634738     6506296
+    u32[12] @0x30 = 0x1D10       7440
+    u32[13] @0x34 = 0x136        310
+    u32[14] @0x38 = 0x636448     6513736
+    u32[15] @0x3C = 0x12D860     1235040
+    u32[16] @0x40 = 0xF138       61752
+    u32[17] @0x44 = 0x763CA8     7748776
+    u32[18] @0x48 = 0x78F340     7926592
+    u32[19] @0x4C = 0x3C79A      247706
+    u32[20] @0x50 = 0xEF2FE8     15675368
+    u32[21] @0x54 = 0xD8F0       55536
+    u32[22] @0x58 = 0x1214       4628
+    u32[23] @0x5C = 0xF008D8     15730904
+    u32[24] @0x60 = 0x5301C      339996
+    u32[25] @0x64 = 0x6EAD       28333
+    u32[26] @0x68 = 0xF538F8     16070904
+    u32[27] @0x6C = 0x73B32      473906
+    u32[28] @0x70 = 0x73B32      473906
+    u32[29] @0x74 = 0xFC742C     16544812
+    u32[30] @0x78 = 0x19B60      105312
+    u32[31] @0x7C = 0x2248       8776
+
+######## 2. brute-force string-table base T ########
+  InventorySlotDescription       idx 0x21299   occs=['0x19052c', '0x191c8c', '0x191cac', '0x1af1cb', '0x1af2d6', '0x1af2fb', '0x20d0e9', '0x2719a5', '0x2719c3', '0x271a10']
+  UseEntityCommandDescription    idx 0x2A929   occs=['0x192529']
+  WorldEntitiesModel             idx 0x9E3F    occs=['0x1da941', '0x1daa71', '0x57ddcb', '0x57e335', '0x5810d7', '0x581106', '0x581362']
+  InventorySlot                  idx 0x2128B   occs=['0x1251aa', '0x1251cf', '0x1c1456', '0x1c14a3', '0x1c1712', '0x1c1757', '0x1c201f', '0x1c2064', '0x1c24f9', '0x1c2546']
+  BattleCameraModel              idx 0x1925B   occs=['0x22be26', '0x22eb48']
+  GameModels                     idx 0x1C10D   occs=['0x1cf50f']
+  BattleCharacterModel           idx 0x37A37   occs=['0x2078e2', '0x279bdf', '0x279c15', '0x279c30']
+  BattleCharacterModel           idx 0x20CB5   occs=['0x2078e2', '0x279bdf', '0x279c15', '0x279c30']
+  BattleCharacterModel           idx 0x337E1   occs=['0x2078e2', '0x279bdf', '0x279c15', '0x279c30']
+  WorldModel                     idx 0x193C1   occs=['0x1254ae', '0x1254c2', '0x1da8c6', '0x1da8df', '0x1dab43', '0x1dae03', '0x1db3b3', '0x1db4b1', '0x1dbc5d', '0x5806e8']
+  WorldModel                     idx 0x2B779   occs=['0x1254ae', '0x1254c2', '0x1da8c6', '0x1da8df', '0x1dab43', '0x1dae03', '0x1db3b3', '0x1db4b1', '0x1dbc5d', '0x5806e8']
+  WorldModel                     idx 0x24CDB   occs=['0x1254ae', '0x1254c2', '0x1da8c6', '0x1da8df', '0x1dab43', '0x1dae03', '0x1db3b3', '0x1db4b1', '0x1dbc5d', '0x5806e8']
+  WorldModel                     idx 0x2029F   occs=['0x1254ae', '0x1254c2', '0x1da8c6', '0x1da8df', '0x1dab43', '0x1dae03', '0x1db3b3', '0x1db4b1', '0x1dbc5d', '0x5806e8']
+  -- forced probe T=0x17C --
+    InventorySlotDescription       entry=0x66667562 rel->None abs-in-md->None
+    UseEntityCommandDescription    entry=0x69772074 rel->None abs-in-md->None
+    WorldEntitiesModel             entry=0x39393939 rel->None abs-in-md->None
+    InventorySlot                  entry=0x74616963 rel->None abs-in-md->None
+    BattleCameraModel              entry=0x4D72656E rel->None abs-in-md->None
+    GameModels                     entry=0x2073736F rel->None abs-in-md->None
+  scan done: 0 candidate hits
+  !! no hits at all
+
+  WINNER: V1rel T=0x17C D=0x0 score=0/13
+  strings[0..15] = [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+
+######## 3. dump parse ########
+  methods=224907 classes=34235
+
+######## 4. token table + decode ########
+  token cells=291682 distinct=174544 kinds={0: 139512, 1: 2, 2: 36257, 4: 3389, 5: 1, 6: 20731, 7: 1, 8: 18285, 10: 29382, 12: 44076, 14: 38, 15: 8} maxidx=0xFFFFFFF
+  kind 0x0  cells=139512  decoded=45142   classname=2      
+  kind 0x1  cells=2       decoded=0       classname=0      
+  kind 0x2  cells=36257   decoded=880     classname=0      
+  kind 0x4  cells=3389    decoded=6       classname=0      
+  kind 0x5  cells=1       decoded=0       classname=0      
+  kind 0x6  cells=20731   decoded=2071    classname=2      
+  kind 0x7  cells=1       decoded=0       classname=0      
+  kind 0x8  cells=18285   decoded=19      classname=0      
+  kind 0xA  cells=29382   decoded=12038   classname=0      
+  kind 0xC  cells=44076   decoded=207     classname=5      
+  kind 0xE  cells=38      decoded=0       classname=0      
+  kind 0xF  cells=8       decoded=0       classname=0      
+
+######## 5. site rescan ########
+  sites rcx=293336 any=574349
+
+######## 6. target cells ########
+  MoveItemAction                   -> []
+  ReplicationUtil                  -> []
+  GameModels                       -> []
+  WorldModel                       -> []
+  BattleCameraModel                -> []
+  BattleCharacterModel             -> []
+  UseEntityCommandDescription      -> []
+  InventorySlot                    -> []
+  InventorySlotDescription         -> []
+  WorldEntitiesModel               -> []
+  CinemachineBrain                 -> []
+  VoiceChatBattleParticipantModel  -> []
+  BattleCharacterSlotData          -> []
+  HideObjectModel                  -> []
+
+  -- anchor: cells 0x7456698 / 0x74315a0 / 0x74f7540 --
+    cell 0x7456698   kind 0x2  idx 0x21299    name=None
+    cell 0x74315A0   kind 0xC  idx 0x22A19    name=None
+    cell 0x74F7540   kind 0x4  idx 0x22A19    name=None
+
+######## 7. MIA / RU site detail ########
+
+######## 8. native window scans (fixed offsets) ########
+  -- INVENTORY_SLOT_GET @0x3C7B930 (160B) --
+  hex: 41 56 48 83 ec 30 80 3d 3d a0 c6 03 00 44 8b f1 75 37 48 8d 0d 4f ad 7d 03 e8 42 13 9c fc 48 8d 0d 13 68 7b 03 e8 36 13 9c fc 48 8d 0d f7 6a 7b 03 e8 2a 13 9c fc 48 8d 0d 63 6c 7b 03 e8 1e 13 9c fc c6 05 01 a0 c6 03 01 48 89 5c 24 48 48 89 6c 24 50 48 89 74 24 28 48 89 7c 24 20 c7 44 24 40 00 00 00 00 66 66 66 0f 1f 84 00 00 00 00 00 48 8b 05 f1 ac 7d 03 83 b8 e4 00 00 00 00 75 0f 48 8b c8 e8 18 16 9c fc 48 8b 05 d9 ac 7d 03 48 8b 88 b8 00 00 00 48 8b 11 48 85 d2 0f 84 37 01
+    mov 0x3C7B9A0   b2=0x05 tgt=0x7456698    <== ISD 0x7456698
+    mov 0x3C7B9B8   b2=0x05 tgt=0x7456698    <== ISD 0x7456698
+    lea 0x3C7B942   b2=0x0D tgt=0x7456698    <== ISD 0x7456698
+    lea 0x3C7B94E   b2=0x0D tgt=0x7432168  
+    lea 0x3C7B95A   b2=0x0D tgt=0x7432458  
+    lea 0x3C7B966   b2=0x0D tgt=0x74325D0  
+  -- NULL_COST 0x741930: 33 c0 c3 cc cc cc cc cc cc cc cc cc cc cc cc cc
+  -- old MOVE 0xA3094E: c0 00 00 00 4d 8b 40 70 48 8b d7 49 8b ce e8 4f
+
+######## 9. summary ########
+  WINNER V1rel T=0x17C D=0x0 score=0/13 LIM=8000000
+  MoveItemAction                   cells=[]
+  ReplicationUtil                  cells=[]
+  GameModels                       cells=[]
+  WorldModel                       cells=[]
+  BattleCameraModel                cells=[]
+  BattleCharacterModel             cells=[]
+  UseEntityCommandDescription      cells=[]
+  InventorySlot                    cells=[]
+  InventorySlotDescription         cells=[]
+  WorldEntitiesModel               cells=[]
+  CinemachineBrain                 cells=[]
+  VoiceChatBattleParticipantModel  cells=[]
+  BattleCharacterSlotData          cells=[]
+  HideObjectModel                  cells=[]

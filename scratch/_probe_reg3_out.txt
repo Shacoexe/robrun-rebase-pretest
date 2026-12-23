@@ -1,0 +1,61 @@
+== PE ==
+  magic=020b ImageBase=000180000000
+
+== md typedef name scan (34724 entries, stride 82) ==
+  td[3349] name=WorldModel ns=Models.Models.WorldModel
+  td[3350] name=VehiclesWorldModel ns=Models.Models.WorldModel.VehiclesWorld
+  td[3351] name=TeleportWorldModel ns=Models.Models.WorldModel.TeleportWorld
+  td[3353] name=SafeZoneWorldModel ns=Models.Models.WorldModel.SafeZoneWorld
+  td[3357] name=EventWorldModel ns=Models.Models.WorldModel.EventWorld
+  td[22820] name=DebugRenderSetup ns=UnityEngine.Rendering.Universal
+  td[22820] (0x5924) name=DebugRenderSetup ns=UnityEngine.Rendering.Universal
+  td76[22820] name=None ns=None
+
+== types[] @ va=000186c91f60 foff=06c90d60 ==
+  first 16 ptrs: 00187668728 001876689c8 00187668b88 00187668e38 00187668f78 00187669238 00187669698 00187669838 00187669a98 00187669c58 00187669ee8 0018766a0c8 0018766a328 0018766a4a8 0018766a788 0018766a908
+  typePtrs[59334] = 00018769bb88 -> foff 07699b88
+  32 bytes @entry: 24 59 00 00 00 00 00 00 00 00 12 00 00 00 00 00 5b 35 00 00 00 00 00 00 00 00 12 00 00 00 00 00
+  as <QI: datapoint=000000005924 bits=00120000 tenum=12
+
+== scan Data sections for expected Il2CppType handles ==
+
+  DebugRenderSetup td=22820 stride=76 handle=00018180f038
+    (no hits in Data sections)
+
+  DebugRenderSetup td=22820 stride=82 handle=000181830710
+    (no hits in Data sections)
+
+  EventWorldModel td=3357 stride=76 handle=0001816a5e24
+    (no hits in Data sections)
+
+  EventWorldModel td=3357 stride=82 handle=0001816aacd2
+    (no hits in Data sections)
+
+  SafeZoneWorldModel td=3353 stride=76 handle=0001816a5cf4
+    (no hits in Data sections)
+
+  SafeZoneWorldModel td=3353 stride=82 handle=0001816aab8a
+    (no hits in Data sections)
+
+  TeleportWorldModel td=3351 stride=76 handle=0001816a5c5c
+    (no hits in Data sections)
+
+  TeleportWorldModel td=3351 stride=82 handle=0001816aaae6
+    (no hits in Data sections)
+
+  VehiclesWorldModel td=3350 stride=76 handle=0001816a5c10
+    (no hits in Data sections)
+
+  VehiclesWorldModel td=3350 stride=82 handle=0001816aaa94
+    (no hits in Data sections)
+
+  WorldModel td=3349 stride=76 handle=0001816a5bc4
+    (no hits in Data sections)
+
+  WorldModel td=3349 stride=82 handle=0001816aaa42
+    (no hits in Data sections)
+
+== token at cell rva 07457be0 ==
+  token=000000004002ac43 usage=2 idx=87585
+  +8: token=00000000200363f9 usage=1 idx=111100
+

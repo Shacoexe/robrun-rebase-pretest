@@ -1,0 +1,71 @@
+== PE sections ==
+  magic=020b ImageBase=000180000000
+  .text    va=00001000 vsz=00706f60 praw=00000400 rsz=00707000 chars=60000020  [EXEC]
+  il2cpp   va=00708000 vsz=0564185f praw=00707400 rsz=05641a00 chars=60000020  [EXEC]
+  .rdata   va=05d4a000 vsz=0152e19c praw=05d48e00 rsz=0152e200 chars=40000040  [DATA]
+  .data    va=07279000 vsz=0092a600 praw=07277000 rsz=00658000 chars=c0000040  [DATA]
+  .pdata   va=07ba4000 vsz=0041af0c praw=078cf000 rsz=0041b000 chars=40000040  [DATA]
+  .tls     va=07fbf000 vsz=00000009 praw=07cea000 rsz=00000200 chars=c0000040  [DATA]
+  .fptable va=07fc0000 vsz=00000100 praw=07cea200 rsz=00000200 chars=c0000040  [DATA]
+  .reloc   va=07fc1000 vsz=00235678 praw=07cea400 rsz=00235800 chars=42000040  [?]
+
+== metadata header ==
+  sanity=fab11baf version=39  fields_parsed=95
+  stringOffset=001149b4 stringSize=0051fd84
+  typeDefinitions off=01667988 size=002b7288 count=34724 (stride check: 82.000000)
+  fidx: stringOffset=8 tdOff=59 tdSize=60 tdCnt39=61
+
+== target typedefs (scanning 34724 entries) ==
+
+== target typedefs found ==
+  typedef[3349] name=WorldModel ns=Models.Models.WorldModel decl=1
+  typedef[3350] name=VehiclesWorldModel ns=Models.Models.WorldModel.VehiclesWorld decl=1
+  typedef[3351] name=TeleportWorldModel ns=Models.Models.WorldModel.TeleportWorld decl=1
+  typedef[3353] name=SafeZoneWorldModel ns=Models.Models.WorldModel.SafeZoneWorld decl=1
+  typedef[3357] name=EventWorldModel ns=Models.Models.WorldModel.EventWorld decl=0
+  (registration scan 0.0s)
+
+== metadata registration ==
+  candidates: ['186bcb610']
+  registration va=000186bcb610 rva=06bcb610
+  genericClasses=44174/000186094bd0 genericInsts=29428/0001860f7fc0 genericMethodTable=276895/000186791c20
+  typesCount=118104 types=000186c91f60
+
+== token scan (Data sections, 0.8s) ==
+  valid tokens by usage: [31077, 3502, 21026, 5476, 29403, 44086, 0] (total=134570)
+  usage=1 tokens: 31077, named: 17833
+  first named samples:
+    va=070bb1e0 idx=66524 name=ITypeDescriptorFilterService ns=System.ComponentModel.Design
+    va=0741ea20 idx=66039 name=IReflectableType ns=System.Reflection
+    va=0741ea28 idx=91218 name=<>c__DisplayClass1_1 ns=
+    va=0741ea98 idx=49187 name=ATGTextJobSystem ns=UnityEngine.UIElements
+    va=0741eaa0 idx=74385 name=OnUnregisterPlayersCallbackInternal ns=Epic.OnlineServices.Sessions
+    va=0741eaa8 idx=98804 name=ResourceCallback ns=
+    va=0741eb18 idx=57061 name=CollidersIdData ns=Models.Utils.Data.Colliders
+    va=0741eb20 idx=82429 name=SmartFormatter ns=UnityEngine.Localization.SmartFormat
+    va=0741eb98 idx=66040 name=IRegisterDisposable ns=Core
+    va=0741eba0 idx=91219 name=<>c ns=
+  WorldModel hits: 0
+
+== self-test: script.json anchors 122023520/122023528 ==
+  +0 rva=0745ee60 token=000000002001cf8d usage=1 idx=59334 valid=True
+       resolve -> tenum=0x12 datapoint=000000005924 name=DebugRenderSetup ns=UnityEngine.Rendering.Universal  [OK]
+  +8 rva=0745ee68 token=00000000200295c1 usage=1 idx=84704 valid=True
+       resolve -> tenum=0x12 datapoint=000000000d17 name=TeleportWorldModel ns=Models.Models.WorldModel.TeleportWorld  [OK]
+
+== EXTENDED SCAN: all sections (dumper-classified Data may have missed it) ==
+  section .text    usage1 tokens=286
+  section il2cpp   usage1 tokens=7670
+  section .rdata   usage1 tokens=504
+  section .data    usage1 tokens=30573
+  section .pdata   usage1 tokens=0
+  section .tls     usage1 tokens=0
+  section .fptable usage1 tokens=0
+  section .reloc   usage1 tokens=0
+  ext hits: 4
+    EXT .data    va=0745ee68 idx=84704 tok=00000000200295c1 name=TeleportWorldModel ns=Models.Models.WorldModel.TeleportWorld decl=1
+    EXT .data    va=07495a88 idx=61604 tok=000000002001e149 name=EventWorldModel ns=Models.Models.WorldModel.EventWorld decl=0
+    EXT .data    va=074bc568 idx=88003 tok=000000002002af87 name=VehiclesWorldModel ns=Models.Models.WorldModel.VehiclesWorld decl=1
+    EXT .data    va=074dcfe0 idx=80336 tok=00000000200273a1 name=SafeZoneWorldModel ns=Models.Models.WorldModel.SafeZoneWorld decl=1
+
+elapsed 3.4s

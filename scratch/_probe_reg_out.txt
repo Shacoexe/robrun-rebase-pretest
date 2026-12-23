@@ -1,0 +1,21 @@
+== PE ==
+  magic=020b ImageBase=0000020000001000 nsec=8
+
+== qword == 34724 (87a4) occurrences in Data sections ==
+  .rdata   va=020000e83860  +16=34724  ptr=000187381de0 -> foff=00000000 datRa=False
+  .rdata   va=020000e83870  +16=0
+  total occurrences: 2
+
+== qword == 37465 (9259) occurrences in Data sections ==
+  total occurrences: 0
+
+== Il2CppType datapoint candidates for TeleportWorldModel (td 3351) ==
+  h82 = IB+tdOff+3351*82 = 0200016abae6
+    (no hits)
+  h76 = IB+tdOff+3351*76 = 0200016a6c5c
+    (no hits)
+  r82 = tdOff+3351*82 = 0000016aaae6
+    (no hits)
+  r76 = tdOff+3351*76 = 0000016a5c5c
+    (no hits)
+

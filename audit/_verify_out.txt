@@ -1,0 +1,38 @@
+== round 13: header patch verification ==
+ScriptMetadata entries=35,179
+
+== 1) GameAssembly SHA-256 ==
+  ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22  OK
+
+== 2) RR_SF cells (ScriptMetadata name + token sanity) ==
+  0x7456240   Models.Models.InventorySlot.InventorySlot_TypeInfo                       tok=000000002002128B usage=1 OK
+  0x7458440   Game.Battle.Entities.Player.Camera.BattleCameraModel_TypeInfo            tok=000000002001925B usage=1 OK
+  0x745BBF0   Models.Models.BattleCharacter.BattleCharacterModel_TypeInfo              tok=0000000020019309 usage=1 OK
+  0x74A22E8   Models.References.Input.UseEntityCommandDescription_TypeInfo             tok=000000002002A929 usage=1 OK
+  0x74B8118   Models.Models.GameModels_TypeInfo                                        tok=000000002001EB7D usage=1 OK
+  0x74DAAE8   Models.Models.WorldEntities.WorldEntitiesModel_TypeInfo                  tok=000000002002B779 usage=1 OK
+  cells OK: 6/6
+
+== 3) RR_NATIVE_MOVE_CLASS_REF = 0x937450 (code site) ==
+  bytes: 48 8b 0d 81 62 ba 06
+  48 8B 0D disp=+112878209 (0x6BA6281) -> target 0x74DD6D8  name=Game.Battle.Inventory.MoveItemAction_TypeInfo  OK
+
+== 4) RR_NATIVE_REPLICATION_CLASS = 0x74BD9B8 (data cell) ==
+  tok=0000000020026D0F name=Models.Replication.ReplicationUtil_TypeInfo  OK
+
+== 5) RR_NATIVE_INVENTORY_SLOT_GET window ==
+  -- NEW 0x3C7B930 (0x3C7B930, 160B): 6 RIP-relative site(s)
+     site 0x3C7B942   -> 0x7456698   Models.References.Inventory.InventorySlotDescription_TypeInfo   <== ISD
+     site 0x3C7B94E   -> 0x7432168   -
+     site 0x3C7B95A   -> 0x7432458   -
+     site 0x3C7B966   -> 0x74325D0   -
+     site 0x3C7B9A0   -> 0x7456698   Models.References.Inventory.InventorySlotDescription_TypeInfo   <== ISD
+     site 0x3C7B9B8   -> 0x7456698   Models.References.Inventory.InventorySlotDescription_TypeInfo   <== ISD
+  verdict NEW:  OK
+  -- OLD 0x74B7898 (negative control) (0x74B7898, 160B): 0 RIP-relative site(s)
+  verdict OLD:  OK (no ISD, as expected)
+
+== 6) RR_NATIVE_NULL_COST = 0x741930 (33 C0 C3) ==
+  bytes: 33 c0 c3  name=-  OK
+
+elapsed 0.8s

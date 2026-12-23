@@ -1,0 +1,44 @@
+== consumer-audit byte verification (independent of rebase_offsets.py) ==
+file: rebase\GameAssembly.dll  size=133299200
+sections: .text(va=0x1000), il2cpp(va=0x708000), .rdata(va=0x5D4A000), .data(va=0x7279000), .pdata(va=0x7BA4000), .tls(va=0x7FBF000), .fptable(va=0x7FC0000), .reloc(va=0x7FC1000)
+
+== 1) RR_NATIVE_MOVE_CLASS_REF = 0x937450 (code site, 7 bytes) ==
+  bytes: 48 8b 0d 81 62 ba 06
+  pattern 48 8B 0D: True  disp=0x6BA6281 -> cell 0x74DD6D8
+  cell qword=0x0000000020023723 usage=1 typeIdx=0x11B91 expected=MoveItemAction (token per _verify_out.txt)
+  VERDICT: OK
+
+== 2) RR_NATIVE_REPLICATION_CLASS = 0x74BD9B8 (data cell) ==
+  cell qword=0x0000000020026D0F usage=1 typeIdx=0x13687 (expect ReplicationUtil tok 0x20026D0F)
+  VERDICT: OK
+
+== 3) RR_NATIVE_INVENTORY_SLOT_GET window 0x3C7B930 (160B, armor_static scan) ==
+  first 32 bytes: 41 56 48 83 ec 30 80 3d 3d a0 c6 03 00 44 8b f1 75 37 48 8d 0d 4f ad 7d 03 e8 42 13 9c fc 48 8d
+  note: byte at +0x12 is 48 8D (LEA rcx,[rip+..] -> ISD cell); armor_static scans
+        48 8B (MOV) only, so its first ISD hit is +0x70. Same cell, same behavior.
+  strict site 0x3C7B9A0 (+0x70) -> 0x7456698 <- InventorySlotDescription
+  strict site 0x3C7B9B8 (+0x88) -> 0x7456698 <- InventorySlotDescription
+  loose scan sites: 0x3C7B9A0(+0x70)->0x7456698, 0x3C7B9B8(+0x88)->0x7456698
+  first strict ISD site: 0x3C7B9A0 (+0x70) (header comment claims +0x12)
+  VERDICT: OK (ISD reachable by consumer scan)
+
+== 4) RR_NATIVE_NULL_COST = 0x741930 (body 33 C0 C3) ==
+  bytes: 33 c0 c3
+  VERDICT: OK
+
+== 5) RR_SF_* cells (raw qword vs _verify_out.txt tokens) ==
+  0x7456240   InventorySlot                qword=0x000000002002128B tok-expected=0x2002128B usage=1  OK
+  0x7458440   BattleCameraModel            qword=0x000000002001925B tok-expected=0x2001925B usage=1  OK
+  0x745BBF0   BattleCharacterModel         qword=0x0000000020019309 tok-expected=0x20019309 usage=1  OK
+  0x74A22E8   UseEntityCommandDescription  qword=0x000000002002A929 tok-expected=0x2002A929 usage=1  OK
+  0x74B8118   GameModels                   qword=0x000000002001EB7D tok-expected=0x2001EB7D usage=1  OK
+  0x74DAAE8   WorldEntitiesModel           qword=0x000000002002B779 tok-expected=0x2002B779 usage=1  OK
+
+== 6) referenced cells (MOVE target, ISD cell) ==
+  0x74DD6D8   MoveItemAction               qword=0x0000000020023723 usage=1 typeIdx=0x11B91
+  0x7456698   InventorySlotDescription     qword=0x0000000020021299 usage=1 typeIdx=0x1094C
+
+== 7) RR_SF_WORLDMODEL = 0x8206828 (kept-old, zero consumers) ==
+  RVA beyond all sections (old-build value; file spans 0x0-0x7F1FC00).
+  Zero consumers repo-wide -> dead define, no runtime effect. CONFIRMED.
+

@@ -1,0 +1,49 @@
+
+  kernel_mapper.cxx
+  smx_drv.c
+  main.c
+C:\Users\norum\Desktop\Rob run\src\driver\smx_drv.c(111,1): warning C4028: formal parameter 3 different from declaration [C:\Users\norum\Desktop\Rob run\projects\RobRunDriver.vcxproj]
+C:\Users\norum\Desktop\Rob run\src\driver\smx_drv.c(123,1): warning C4028: formal parameter 3 different from declaration [C:\Users\norum\Desktop\Rob run\projects\RobRunDriver.vcxproj]
+C:\Users\norum\Desktop\Rob run\src\driver\smx_drv.c(812,22): warning C4996: 'ExAllocatePoolWithTag': ExAllocatePoolWithTag is deprecated, use ExAllocatePool2. [C:\Users\norum\Desktop\Rob run\projects\RobRunDriver.vcxproj]
+  rr_aim.c
+  rr_chain.c
+  rr_draw.c
+  rr_find.c
+  rr_freecam.c
+  rr_freecam_targets.c
+  RobRunDriver.vcxproj -> C:\Users\norum\Desktop\Rob run\bin\RobRunDriver.sys
+  rr_game.c
+  rr_los.c
+  rr_los_capture.c
+  rr_los_geom.c
+  rr_los_runtime.c
+  rr_materials.c
+  rr_mem.c
+  rr_norecoil.c
+  rr_silent.c
+  rr_silent_target.c
+  mapper.cxx
+  rr_spawn.c
+  rr_unity.c
+  rr_window.c
+  Generating Code...
+  portable_executable.cxx
+  util.cxx
+  Compiling...
+  rr_world_mesh.c
+  Generating Code...
+  gpu.cpp
+  driver.cxx
+  menu.cpp
+  menu_ui.cpp
+  service.cxx
+  Generating Code...
+  imgui.cpp
+  imgui_draw.cpp
+  imgui_impl_dx11.cpp
+  imgui_impl_win32.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  RobRunMapper.vcxproj -> C:\Users\norum\Desktop\Rob run\bin\RobRunMapper.exe
+  Generating Code...
+  RobRun.vcxproj -> C:\Users\norum\Desktop\Rob run\bin\RobRun.exe

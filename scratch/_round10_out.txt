@@ -1,0 +1,67 @@
+[round10] start 2026-12-23 06:28:34
+GameAssembly SHA-256: ba1f6c3e1ce673a6339699d5db6721707b1417937dc07992e5f889a75f784e22  (OK)
+GA size 133,299,200
+  sec .text    va=0x1000     vsize=0x706F60   praw=0x400      rawsize=0x707000
+  sec il2cpp   va=0x708000   vsize=0x564185F  praw=0x707400   rawsize=0x5641A00
+  sec .rdata   va=0x5D4A000  vsize=0x152E19C  praw=0x5D48E00  rawsize=0x152E200
+  sec .data    va=0x7279000  vsize=0x92A600   praw=0x7277000  rawsize=0x658000
+  sec .pdata   va=0x7BA4000  vsize=0x41AF0C   praw=0x78CF000  rawsize=0x41B000
+  sec .tls     va=0x7FBF000  vsize=0x9        praw=0x7CEA000  rawsize=0x200
+  sec .fptable va=0x7FC0000  vsize=0x100      praw=0x7CEA200  rawsize=0x200
+  sec .reloc   va=0x7FC1000  vsize=0x235678   praw=0x7CEA400  rawsize=0x235800
+script.json lines=3,299,287  ScriptMetadata entries=35,179
+distinct *_TypeInfo names: 29,744
+
+== target cells ==
+-- RR_SF_USEENTITYCOMMANDDESCRIPTION (UseEntityCommandDescription): 1 candidate(s)
+     0x74A22E8    Models.References.Input.UseEntityCommandDescription_TypeInfo
+-- RR_SF_INVENTORYSLOT (InventorySlot): 1 candidate(s)
+     0x7456240    Models.Models.InventorySlot.InventorySlot_TypeInfo
+-- RR_SF_GAMEMODELS (GameModels): 1 candidate(s)
+     0x74B8118    Models.Models.GameModels_TypeInfo
+-- RR_SF_WORLDMODEL (WorldModel): 0 candidate(s)
+-- RR_SF_BATTLECAMERAMODEL (BattleCameraModel): 1 candidate(s)
+     0x7458440    Game.Battle.Entities.Player.Camera.BattleCameraModel_TypeInfo
+-- RR_SF_WORLDENTITIESMODEL (WorldEntitiesModel): 1 candidate(s)
+     0x74DAAE8    Models.Models.WorldEntities.WorldEntitiesModel_TypeInfo
+-- RR_SF_BATTLECHARACTERMODEL (BattleCharacterModel): 1 candidate(s)
+     0x745BBF0    Models.Models.BattleCharacter.BattleCharacterModel_TypeInfo
+-- RR_NATIVE_REPLICATION_CLASS (ReplicationUtil): 1 candidate(s)
+     0x74BD9B8    Models.Replication.ReplicationUtil_TypeInfo
+-- RR_NATIVE_MOVE_CLASS_REF (MoveItemAction): 1 candidate(s)
+     0x74DD6D8    Game.Battle.Inventory.MoveItemAction_TypeInfo
+
+anchor check: cell 0x7456698 -> 'Models.References.Inventory.InventorySlotDescription_TypeInfo' (expect ...InventorySlotDescription_TypeInfo)
+ISD cell = 0x7456698
+
+== cell content decode (file bytes at cell RVA) ==
+  RR_SF_USEENT 0x74A22E8    raw=0x000000002002A929 tok=0x2002A929 usage=1 idx=0x15494 valid=True hi32=0x0
+  RR_SF_INVENT 0x7456240    raw=0x000000002002128B tok=0x2002128B usage=1 idx=0x10945 valid=True hi32=0x0
+  RR_SF_GAMEMO 0x74B8118    raw=0x000000002001EB7D tok=0x2001EB7D usage=1 idx=0xF5BE valid=True hi32=0x0
+  RR_SF_BATTLE 0x7458440    raw=0x000000002001925B tok=0x2001925B usage=1 idx=0xC92D valid=True hi32=0x0
+  RR_SF_WORLDE 0x74DAAE8    raw=0x000000002002B779 tok=0x2002B779 usage=1 idx=0x15BBC valid=True hi32=0x0
+  RR_SF_BATTLE 0x745BBF0    raw=0x0000000020019309 tok=0x20019309 usage=1 idx=0xC984 valid=True hi32=0x0
+  RR_NATIVE_RE 0x74BD9B8    raw=0x0000000020026D0F tok=0x20026D0F usage=1 idx=0x13687 valid=True hi32=0x0
+  RR_NATIVE_MO 0x74DD6D8    raw=0x0000000020023723 tok=0x20023723 usage=1 idx=0x11B91 valid=True hi32=0x0
+
+== code sites targeting candidate cells ==
+  RR_NATIVE_MOVE_CLASS_REF cell 0x74DD6D8   (Game.Battle.Inventory.MoveItemAction_TypeInfo)
+     48 8B 0D sites: 27 ['0x937450 disp=0x6BA6281', '0x937AE1 disp=0x6BA5BF0', '0x9449B3 disp=0x6B98D1E', '0x94D38A disp=0x6B90347', '0x97D8B5 disp=0x6B5FE1C', '0x97D9B3 disp=0x6B5FD1E', '0x97DCDA disp=0x6B5F9F7', '0x97E15C disp=0x6B5F575']
+     48 8B 05 sites: 0 []
+  RR_NATIVE_REPLICATION_CLASS cell 0x74BD9B8   (Models.Replication.ReplicationUtil_TypeInfo)
+     48 8B 0D sites: 160 ['0x8D4924 disp=0x6BE908D', '0x8D4940 disp=0x6BE9071', '0x8D4961 disp=0x6BE9050', '0xA7A4B1 disp=0x6A43500', '0xA7A4C9 disp=0x6A434E8', '0xBD7A95 disp=0x68E5F1C', '0xBD7AAD disp=0x68E5F04', '0xBD7B5B disp=0x68E5E56']
+     48 8B 05 sites: 215 ['0x999752 disp=0x6B2425F', '0x99976A disp=0x6B24247', '0x99B0A8 disp=0x6B22909', '0x99B0C0 disp=0x6B228F1', '0x99B0E9 disp=0x6B228C8', '0x99B105 disp=0x6B228AC', '0x9A9D24 disp=0x6B13C8D', '0x9A9D3C disp=0x6B13C75']
+
+== INVENTORY_SLOT_GET window 0x74B7898 (160B, armor_static mask) ==
+
+== stale cross-checks ==
+  old RR_NATIVE_REPLICATION_CLASS    0x78FD370   name=None  bytes: 90 09 20 00 18 0a 20 00 70 b0 f6 06 20 0a 20 00
+  old RR_NATIVE_MOVE_CLASS_REF       0xA3094E    name=None  bytes: c0 00 00 00 4d 8b 40 70 48 8b d7 49 8b ce e8 4f
+  old RR_SF_USEENTITYCOMMANDDESC     0x81E76E8   name=None  bytes: 80 a6 88 a6 90 a6 98 a6 a0 a6 a8 a6 b0 a6 b8 a6
+  old RR_SF_INVENTORYSLOT            0x8277570   name=None  bytes: ?
+  old RR_SF_GAMEMODELS               0x81B8870   name=None  bytes: 70 a8 78 a8 80 a8 88 a8 90 a8 98 a8 a0 a8 a8 a8
+  old RR_SF_WORLDMODEL/BATTLECHAR    0x8206828   name=None  bytes: ?
+  old RR_SF_BATTLECAMERAMODEL        0x823C210   name=None  bytes: ?
+  old RR_SF_WORLDENTITIESMODEL       0x82486C0   name=None  bytes: ?
+
+[round10] done in 00:00:01
