@@ -1,0 +1,11 @@
+session 3b-3f: scan evidence + BSOD diagnosis + fix write-through
+
+- SESSION_3F_SCAN.md: diagnosi crash --scan v2 (timeline, root cause 0-byte
+  = flush ofstream in OS cache + NTFS journal replay, fix 3f)
+- agent_log.md/.txt: diario completo sessioni 3 -> 3f (EAC kick, D1, scan)
+- src/: snapshot driver.cxx (scan v3f: write-through evidence, guard
+  translate_va pre-read, progress log /256), kernel_mapper.cxx, include.hxx
+- logs/: mapper_build 1-4, mapper_run_3c/3cA/3cD, mapper_scan_3d.txt
+- tools/diag: amcache/exclusions/usn/defender scripts + output
+- scratch: _parse_dump.py (minidump parser), _bugcheck_diag.ps1,
+  _build_3f.bat/.log, vuln_driver_extracted.sys

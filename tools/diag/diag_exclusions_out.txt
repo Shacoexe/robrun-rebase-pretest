@@ -1,0 +1,79 @@
+﻿=== ExclusionPath ===
+C:\Stellaris
+C:\Users\norum\AppData\Local\Temp
+C:\Users\norum\Desktop\cheat3
+C:\Users\norum\Desktop\cheatpt2
+C:\Users\norum\Desktop\Rob run
+C:\Users\norum\Downloads\Xeno-v1.3.30.exe
+C:\Users\norum\re_rob
+C:\Users\norum\robrun
+C:\Users\norum\robrun\video_cheat
+C:\Windows\Temp
+D:\AmongUs
+D:\ARK
+D:\ARK Survival Ascended
+D:\ARK\ARK Survival Ascended\ShooterGame
+D:\Backrooms Escape Together
+D:\Bodycam
+D:\ELDEN RING NIGHTREIGN
+D:\forza
+D:\Friday the 13th The Game
+D:\Hearts of Iron IV
+D:\How to Fish
+D:\Mall Rivals
+D:\MECCHA CHAMELEON
+D:\Moo Who
+D:\Outlast
+D:\Slip & Skid
+D:\Stellaris
+D:\Subnautica 2
+D:\Worms W.M.D Wormhole
+=== ExclusionProcess ===
+
+=== Get-MpThreatDetection (ultime 10) ===
+12/23/2026 2:36:56 PM  ->  file:_C:\Users\norum\AppData\Local\Temp\scoped_dir19728_1869954341\Salmon_AV.exe; file:_C:\Users\norum\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Salmon_AV.lnk; startup:_C:\Users\norum\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Salmon_AV.lnk
+12/23/2026 1:00:26 AM  ->  file:_C:\Users\norum\AppData\Local\Temp\Rar$DRb22316.15803.rartemp\Rob Run Menu\Rob Run Menu.exe
+12/23/2026 12:59:43 AM  ->  file:_C:\Users\norum\Desktop\Rob Run Menu\Rob Run Menu.exe
+12/23/2026 12:48:12 AM  ->  file:_C:\Users\norum\robrun\video_cheat\extracted\Rob Run Menu\Rob Run Menu.exe
+12/22/2026 1:03:15 AM  ->  file:_C:\Users\norum\re_rob\vesper_storfilter_analysis\StorFilter.sys
+12/22/2026 12:59:17 AM  ->  file:_C:\Users\norum\re_rob\extract\vesper\spuf\build\StorFilter.sys
+12/20/2026 3:02:30 PM  ->  file:_C:\Users\norum\AppData\Local\Temp\scoped_dir19728_1869954341\Salmon_AV.exe; file:_C:\Users\norum\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Salmon_AV.lnk; startup:_C:\Users\norum\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Salmon_AV.lnk
+
+=== RealTimeProtection ===
+DisableRealtimeMonitoring: False
+DisableBehaviorMonitoring: False
+PUAProtection: 2
+
+=== Quarantine entries (Count + mtime) ===
+Count: 13
+12/23/2026 2:37:10 PM  {8003D7D1-0000-0000-80DA-B84FDA7D3B3D}  1198 B
+12/23/2026 12:59:59 AM  {8007591B-0000-0000-26A1-AF897332BC80}  482 B
+12/6/2026 12:14:48 PM  {8006F622-0000-0000-3556-098AB134F874}  601 B
+12/6/2026 12:12:40 PM  {80071A6B-0000-0000-5088-06AD304B4A60}  641 B
+11/28/2026 2:04:31 AM  {8006A737-0000-0000-8A1A-785E73B9CB71}  450 B
+11/28/2026 2:04:10 AM  {8006A737-0000-0000-B32D-80B0C57CA186}  458 B
+11/25/2026 8:00:46 PM  {8007050D-0000-0000-DDA2-1955662CB154}  681 B
+11/21/2026 5:09:07 PM  {8004BF8E-0000-0000-99AF-4DB63499FAAD}  445 B
+11/20/2026 6:57:18 PM  {8006A737-0000-0000-4012-FF7841A96B45}  610 B
+11/20/2026 6:54:28 PM  {8006A737-0000-0000-745A-06E7EADFAE59}  634 B
+11/18/2026 12:11:21 AM  {8006F622-0000-0000-45B7-A8A8C327708C}  521 B
+10/29/2026 6:58:43 PM  {8004BF8E-0000-0000-8CCE-55CE0A93BB00}  397 B
+10/29/2026 6:56:58 PM  {8006F622-0000-0000-6BFF-DA1909C7B55E}  425 B
+
+=== HVCI / Memory Integrity ===
+VirtualizationBasedSecurityStatus: 2
+SecurityServicesRunning: 0
+VBS Status=2 Services=0 Req=0 Available=
+
+=== Residui servizio BiosTool ===
+WbioSrvc  Stopped  Windows Biometric Service
+
+=== .sys random recenti in Temp (ultime 2h) ===
+
+=== bin\RobRunMapper.exe (stato ora) ===
+Size: 555520  LastWrite: 12/23/2026 6:25:26 PM
+SHA256: 8F502BAE3B74C57251AAA252F0E9E1C6AC0E9B978BBCC34368F25FAD91B3F0D1
+
+=== Defender status ===
+AMRunningMode: Normal  RealTime: True  Antispyware: True
+=== FINE ===
